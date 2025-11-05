@@ -1,3 +1,33 @@
+Home
+# ⚙️ LuckySky-Opalium
+> **Status:** 🚧 *IN PRODUCTION* – Not available at the moment
+
+---
+
+This repository is currently under active development.  
+The LuckySky-Opalium plugin is being built step-by-step from the original in-game command logic into a full Paper plugin with GUI, scoreboard integration, and world management.
+
+Stay tuned for updates — documentation, installation guides, and examples will appear here once the first stable build is ready.
+
+---
+
+### 🧱 Planned Features
+- Start / Stop / Reset game sessions
+- Safe platform auto-rebuild
+- Wither boss event system
+- Entity wipes and timers
+- GUI-based controls
+- Multiverse & LuckPerms integration
+
+---
+
+📦 Repository: [https://github.com/DemusOpalium/luckysky-opalium](https://github.com/DemusOpalium/luckysky-opalium)
+
+## ⚠️ Under Construction
+This page will be available once the first plugin build is released.
+
+
+
 # 🌌 LuckySky-Opalium
 
 A Paper plugin for *Opalium's LuckySky* minigame — transforming complex in-game command-block setups into a single modular plugin.
